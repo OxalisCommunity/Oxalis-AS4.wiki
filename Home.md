@@ -4,7 +4,7 @@ AS4 messages is triggered by setting the transport profile identifier of one of 
 
 * [Installation guide](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/installation/index.md)
 * [OpenPEPPOL Test Bed](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/peppol-test-bed/index.md)
-[CEF connectivity test](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/cef-connectivity/index.md)
+* [CEF connectivity test](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/cef-connectivity/index.md)
 
 ## Are you Contributor?
 
