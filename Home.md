@@ -6,6 +6,11 @@ AS4 messages is triggered by setting the transport profile identifier of one of 
 * [OpenPEPPOL Test Bed](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/peppol-test-bed/index.md)
 * [CEF connectivity test](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/cef-connectivity/index.md)
 
+***
+**NOTE**: Please refer [**Oxalis WIKI**](https://github.com/OxalisCommunity/oxalis/wiki) for more details
+
+***
+
 ## Are you Contributor?
 
 We are actively looking for contributors who can contribute to Oxalis-AS4 and associated Git repositories. You can start fixing issues by selecting any existing issue or you can add new feature. Please refer [Pull request Checklist](https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/pull_request_template.md) while generating new pull request. Team will review your code, if it will meet desired goal, and will be according to standards and guidelines then it will be merged to master.
